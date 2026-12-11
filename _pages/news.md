@@ -11,7 +11,7 @@ author_profile: true
   <div class="news-card">
     <div class="news-date">Dec. 2026</div>
     <div class="news-text">
-      My Ph.D. dissertation is selected as an <strong>Outstanding Doctoral Dissertation</strong> by School of Mechanical Engineering, Shanghai Jiao Tong University!
+      My Ph.D. dissertation is selected as an <strong>Outstanding Doctoral Dissertation</strong> by School of Mechanical Engineering, Shanghai Jiao Tong University.
     </div>
   </div>
 
