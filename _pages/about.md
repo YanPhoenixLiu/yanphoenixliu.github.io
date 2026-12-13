@@ -36,10 +36,10 @@ Materials and their fascinating applications for energy utilization and system r
 
 **Acknowledgments**
 <div style="text-align: justify">
-I am deeply grateful to <strong>Prof. Xiaojing Liu (刘晓晶)</strong>, my Ph.D. supervisor, for his generous, continuous, and far-sighted guidance and support. His mentorship has profoundly shaped my scientific thinking, broadened my academic horizons, and encouraged me to pursue independent research. I am particularly grateful for his enduring trust in me and support for my academic and professional development.
+I am deeply grateful to Prof. Xiaojing Liu (刘晓晶), my Ph.D. supervisor, for his generous, continuous, and far-sighted guidance and support. His mentorship has profoundly shaped my scientific thinking, broadened my academic horizons, and encouraged me to pursue independent research. I am particularly grateful for his enduring trust in me and support for my academic and professional development.
 <div style="height: 1.0em;"></div>
 <div style="text-align: justify">
-I extend my heartfelt gratitude to <strong>Prof. Tengfei Zhang (张滕飞)</strong>, my undergraduate class advisor, who opened the door to science and academia for me. His unwavering encouragement, warmth, and emotional support have accompanied me throughout my academic journey. He has been a real role model in my life.
+I extend my heartfelt gratitude to Prof. Tengfei Zhang (张滕飞), my undergraduate class advisor, who opened the door to science and academia for me. His unwavering encouragement, warmth, and emotional support have accompanied me throughout my academic journey. He has been a real role model in my life.
 </div>
 
 
