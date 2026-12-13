@@ -9,8 +9,6 @@ redirect_from:
 
 <div style="text-align: justify">
 
-I gratefully acknowledge <strong>Prof. Xiaojing Liu</strong> from Shanghai Jiao Tong University for his generous, continuous and far-sighted supervision and support.
-
 </div>
 
 {% include base_path %}
