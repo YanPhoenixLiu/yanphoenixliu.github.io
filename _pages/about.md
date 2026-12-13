@@ -32,11 +32,16 @@ Materials and their fascinating applications for energy utilization and system r
 - Advanced Interfacial Materials
 - AI for Energy
 
-<div style="height: 2.0em;"></div>
+<div style="height: 5.0em;"></div>
 
 **Acknowledgments**
 <div style="text-align: justify">
+Throughout my academic journey, I have been fortunate to receive guidance, encouragement, and support from many wonderful people, to whom I am sincerely grateful. Here, I would like to express my special gratitude to two individuals who have played particularly meaningful roles in my academic journey.
+</div>
+<div style="height: 1.0em;"></div>
+<div style="text-align: justify">
 I am deeply grateful to Prof. Xiaojing Liu (刘晓晶), my Ph.D. supervisor, for his generous, continuous, and far-sighted guidance and support. His mentorship has profoundly shaped my scientific thinking, broadened my academic horizons, and encouraged me to pursue independent research. I am particularly grateful for his enduring trust in me and support for my academic and professional development.
+</div>
 <div style="height: 1.0em;"></div>
 <div style="text-align: justify">
 I extend my heartfelt gratitude to Prof. Tengfei Zhang (张滕飞), my undergraduate class advisor, who opened the door to science and academia for me. His unwavering encouragement, warmth, and emotional support have accompanied me throughout my academic journey. He has been a real role model in my life.
